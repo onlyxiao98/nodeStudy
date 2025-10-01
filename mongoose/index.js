@@ -24,6 +24,8 @@ mongoose.connection.on('connected', () => {
 const mySchema = new mongoose.Schema({
     name: String,
     age: Number,
+}, {
+    collection: 'myDB',
 })
 
 const myDBModel = mongoose.model('myDB', mySchema)
